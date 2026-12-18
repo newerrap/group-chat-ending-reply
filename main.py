@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-MESSAGE = "Motion carried unanimously: whoever replies next organises it, pays for it, and explains it to Mum."
+MESSAGE = "Motion carried unanimously: whoever replies next organises it, pays for it, and explains it to Mum over Sunday lunch."
 
 
 def main() -> None:
